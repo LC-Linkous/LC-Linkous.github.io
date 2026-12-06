@@ -331,3 +331,9 @@ using particle swarm optimization to tune exposure for plasmonic bowtie
 nanoantennas. Code behind
 [*Optimization of Plasmonic Bowtie Nanoantenna Design and Fabrication with Swarm Algorithm Proximity Effect Correction*](https://doi.org/10.1117/12.3081068)
 (SPIE 2026).
+
+**[LED I–V Lab](https://github.com/interactive-hardware-interfacing/led-iv-lab)** —
+the browser-based diode I–V lab from
+[Demos and interactive labs](#demos-and-interactive-labs) is now a shared effort, with a few
+contributors joining to help develop the page, firmware, and lab materials.
+Contributions are welcome through the repository. This project uses custom hardware that is not open source.
