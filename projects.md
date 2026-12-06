@@ -151,6 +151,16 @@ include slides, additional examples, and group assignments. Teaching approach
 and outcomes from this material are written up in ASEE papers; see
 [Publications](/publications).
 
+
+**[Electromagnetics notes](https://lc-linkous.github.io/electromagnetics_notes/)**
+([source](https://github.com/LC-Linkous/electromagnetics_notes)) —
+an interactive topic map for the VCU EMF course sequence. Each
+topic card has a summary, the key equation, Sadiku readings, common sticking
+points, and a check question, and students can mark topics shaky / okay / solid
+in their own browser to get a gaps view and a printable study sheet. An
+equation builder walks through Gauss's law, Ampère's law, Biot–Savart,
+potential, flux, and boundary conditions, explaining common errors.
+
 **[Cryptography and encryption](https://github.com/LC-Linkous/cryptography_examples)** —
 basic encryption methods, their decryption, and an overview of cryptography,
 with demos and references for further reading.
