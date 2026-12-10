@@ -101,8 +101,9 @@ any of the device manufacturers.
 | NanoVNA-F V2 / V3 | [nanoVNA_python](https://github.com/LC-Linkous/nanoVNA_python) | [`nvnapython`](https://pypi.org/project/nvnapython/) | [nanoVNA Web](/tools/#nanovna-web) |
 | HackRF One | [hackRF_python](https://github.com/LC-Linkous/hackRF_python) | [`hackrfpy`](https://pypi.org/project/hackrfpy/) | [hackrf-web](/tools/#hackrf-web) |
 
-`tsapython` is archived with a DOI and is citable:
-[doi:10.5281/zenodo.20546764](https://doi.org/10.5281/zenodo.20546764).
+`tsapython` and `nvnapython` are archived with DOIs and are citable:
+[doi:10.5281/zenodo.20546764](https://doi.org/10.5281/zenodo.20546764) and
+[doi:10.5281/zenodo.20685801](https://doi.org/10.5281/zenodo.20685801).
 
 <figure class="half">
   <img src="/media/imgs/projects/nanovna-python-waterfall.webp" alt="Four live plots from nanoVNA_python: S11 magnitude, S11 phase, a magnitude-history waterfall, and a complex-plane trace">
@@ -126,10 +127,9 @@ CircuitPython for boards driving a NiceRF SA868, and `foxlib-c` in C, shipped as
 a UF2. Both are written against the same `PROTOCOL.md` contract as the page and
 its simulated board, so a fox configured in the browser behaves the same
 whichever firmware it runs. Supported targets are the DC34 fox (XIAO ESP32-C3 +
-SA868), the AI6YM PicoFox, and network foxes on XIAO C3/C6/C5/S3, Waveshare
-ESP32-S3-Nano, FireBeetle 2 ESP32-C5, and Arduino Nano 33 BLE; the network
-targets are experimental. A headless batch flasher writes a fleet of boards from
-one CSV.
+SA868), the AI6YM PicoFox, and network foxes on XIAO C3/C6/C5/S3, XIAO
+nRF52840, Waveshare ESP32-S3-Nano, FireBeetle 2 ESP32-C5, and Arduino Nano 33
+BLE. A headless batch flasher writes a fleet of boards from one CSV.
 
 **[fox-hunt-web firmware](https://github.com/LC-Linkous/fox-hunt-web)** is the
 receive-side CircuitPython for the same XIAO + SA868 board, with transmit
@@ -204,10 +204,11 @@ with no hardware.
 
 A collection of browser-based teaching material for undergraduate electronics
 and wireless courses, kept in its own GitHub organization so each piece can be
-pulled into a course on its own. Everything runs as a static page in Chrome or
-Edge, carries a `PROTOCOL.md` that the page, the simulated hardware, and the
-firmware are written against, and has a demo mode so it can be used without
-the hardware on the desk.
+pulled into a course on its own. Everything runs as a static page. The
+hardware pieces run in Chrome or Edge, carry a `PROTOCOL.md` that the page,
+the simulated hardware, and the firmware are written against, and have a demo
+mode so they can be used without the hardware on the desk; the simulation labs
+need no hardware and run in any modern browser.
 
 **Interactive labs**
 
@@ -226,6 +227,14 @@ the hardware on the desk.
   off the main thread, every tab's state lives in the URL so a configuration
   can be shared as a link, and closed-form benchmarks gate each deploy. No
   hardware involved; this one is all simulation.
+- **[Signals & Modulation Lab](https://interactive-hardware-interfacing.github.io/signal-modulation-lab/)**
+  ([source](https://github.com/interactive-hardware-interfacing/signal-modulation-lab)) —
+  a companion to the EMF lab for an introductory communication systems
+  course: analog modulation, demodulation in noise, a superheterodyne AM
+  receiver, digital modulation and BER, GFSK, OFDM, DSSS and LoRa, sampling,
+  and the FFT. Several tabs carry a typed message through the whole link and
+  back to text, and every view, noise included, can be shared as a link. Also
+  all simulation.
 
 **Wireless demos** — six short demos on Seeed XIAO ESP32-C3 boards using
 ESP-NOW, each isolating one idea. The page flashes the CircuitPython firmware
@@ -238,10 +247,10 @@ and then shows what is happening over the air.
 | [wireless-address-demo](https://interactive-hardware-interfacing.github.io/wireless-address-demo/) | Unicast vs. broadcast, with acknowledgements | 4 |
 | [telemetry-demo](https://interactive-hardware-interfacing.github.io/telemetry-demo/) | Sensor data over the air (HC-SR04 range finder) | 2 |
 | [rssi-demo](https://interactive-hardware-interfacing.github.io/rssi-demo/) | Signal strength against distance and transmit power | 2 |
-| [espsdr-demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | The 2.4 GHz band as an SDR: spectrum, waterfall, I/Q, using ESPARGOS ESP-SDR firmware on the receiver | 1–2 |
+| [espsdr-demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | The 2.4 GHz band as an SDR: spectrum, waterfall, I/Q, using ESPARGOS ESP-SDR firmware on the receiver (the full tool is [espsdr-web](/tools/#espsdr-web)) | 1–2 |
 
 The firmware side of these is under [Embedded and firmware](#embedded-and-firmware);
-the two labs also appear with the other browser instruments on
+the three labs also appear with the other browser instruments on
 [Tools](/tools/#teaching-instruments).
 
 ---
