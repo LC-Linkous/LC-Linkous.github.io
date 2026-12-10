@@ -37,7 +37,7 @@ groups:
           - CW meter for trimming an antenna
           - Replay a recording, or save it as a WebM clip
           - Exports CSV, Touchstone, and PNG
-        hardware: NanoVNA-F V2 / V3 over USB
+        hardware: NanoVNA-F V2 / V3 over USB (not V2/SAA-2 protocol devices)
         browser: Chrome or Edge
         links:
           - { label: Open, url: "https://lc-linkous.github.io/nanovna-web/" }
@@ -57,10 +57,6 @@ groups:
           watching one number. Exports CSV, Touchstone `.s1p` / `.s2p`, and plot
           PNGs, and pulls a screenshot of the instrument's own screen over the
           same cable.
-        tested: >-
-          *Tested on:* NanoVNA-F V3. *Selectable but untested:* NanoVNA-H4 and
-          the generic profile. Devices that speak the V2/SAA-2 binary protocol
-          will not work.
 
       - id: tinysa-web
         name: tinySA Web
@@ -75,7 +71,7 @@ groups:
           - Replay a recording, or save it as a WebM clip
           - Copy the current settings as a tsapython script
           - Generator mode for a commanded tone
-        hardware: tinySA / tinySA Ultra over USB
+        hardware: tinySA / tinySA Ultra over USB, firmware v1.4-182 or later
         browser: Chrome or Edge
         links:
           - { label: Open, url: "https://lc-linkous.github.io/tinysa-web/" }
@@ -98,10 +94,6 @@ groups:
           Ultra family the SD card can be listed and its files downloaded; and
           *Copy as Python* writes a `tsapython` script for the current sweep.
           Generator mode puts the device into output mode for a commanded tone.
-        tested: >-
-          *Tested on:* tinySA Ultra (ZS405). *Selectable but untested:* tinySA
-          Basic (ZS304) and Ultra+ (ZS406/ZS407). Needs device firmware
-          v1.4-182 or later.
 
       - id: hackrf-web
         name: hackrf-web
@@ -162,40 +154,18 @@ groups:
           - { label: Changelog, url: "https://github.com/LC-Linkous/espsdr-web/blob/main/CHANGELOG.md" }
           - { label: Protocol, url: "https://github.com/LC-Linkous/espsdr-web/blob/main/PROTOCOL.md" }
           - { label: ESP-SDR, url: "https://github.com/ESPARGOS/esp-sdr" }
-        body: |-
+        body: >-
           A browser SDR for ESP32 boards running ESPARGOS's
-          [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) burst firmware: flash
-          the board from ESPARGOS's browser installer, connect over Web
-          Serial, and get a live spectrum and waterfall with click-to-tune and
-          a channel overlay, plus the time domain and I/Q of each capture.
-          Each burst is 16,380 I/Q samples, so the sample rate decides how
-          much time and bandwidth one capture covers; *Optimize rate* drops to
-          the lowest rate a decoder can use, for the longest listening window.
-
-          The decoders run in a Web Worker: BLE advertising on channels
-          37/38/39; 802.15.4 with Zigbee NWK and Thread 6LoWPAN dissectors;
-          Wi-Fi 802.11b with SSIDs from beacons and ESP-NOW payloads pulled out
-          of Espressif action frames; and the OFDM L-SIG header for Wi-Fi
-          airtime by rate, on 5 GHz too with an ESP32-C5. Packets land in a
-          dock with a per-device view, can be held as traces side by side,
-          and export as JSON or as pcap that can be used by Wireshark. Recordings
-          are bit-exact SigMF, readable by GNU Radio and inspectrum and
-          replayable in the page.
-
-          Because it captures in bursts, it samples the air rather than
-          hearing all of it (and some data can be missed): the truncated frames are marked, 
-          a failed CRC is not shown as a packet, and then the counters keep detections, valid
-          packets, and CRC failures apart. Levels are dBFS until a one-point
-          dBm calibration is set (which is optional). This project is RX only right now, 
-          with no continuous audio demodulation. 
-          During developement, the page's serial protocol is frozen against a pinned
-          ESP-SDR revision, and a weekly check opens an issue when upstream
-          changes it (for now).
-        tested: >-
-          *Tested on:* XIAO ESP32-S3, XIAO ESP32-C5, and an ESP32-C3 running
-          stock ESP-SDR; each matched the frozen protocol baseline step for
-          step (December 2026). Every decoder is checked in CI against an
-          independent synthetic signal generator. OTA testing is in progress. 
+          [ESP-SDR](https://github.com/ESPARGOS/esp-sdr) burst firmware. Over Web
+          Serial it shows a live spectrum and waterfall with click-to-tune, plus the
+          time domain and I/Q of each capture. It decodes BLE advertising, 802.15.4
+          (Zigbee and Thread), Wi-Fi 802.11b including ESP-NOW, and Wi-Fi OFDM
+          airtime by rate, on 5 GHz too with an ESP32-C5. Packets export as pcap for
+          Wireshark, and recordings save as SigMF for GNU Radio. Because it captures
+          in short bursts, it samples the air rather than hearing all of it, so some
+          packets are missed; truncated frames are marked, and failed CRCs are
+          counted separately rather than shown. Levels are in dBFS unless the
+          optional dBm calibration is set. Receive-only for now.
 
   - id: fox-hunting
     name: Fox hunting
@@ -229,13 +199,6 @@ groups:
           building more than one at a time. The firmware behind it, `foxlib`
           (CircuitPython) and `foxlib-c` (C, shipped as UF2), is described on
           [Projects](/projects/#embedded-and-firmware).
-        tested: >-
-          *On the air:* all FM templates on a XIAO ESP32-C3 + SA868 on 2 m and
-          70 cm; PicoFox; `foxlib-c` on a rev 3 board. *Network foxes on the
-          bench:* all five templates on the XIAO ESP32-S3, -C6, and -C5; the
-          BLE templates on the XIAO ESP32-C3 and XIAO nRF52840 (November 2026).
-          *Experimental:* `foxlib-c` on the ESP32 boards, and the Waveshare
-          ESP32-S3-Nano and Arduino Nano 33 BLE variants.
 
       - id: fox-hunt-web
         name: fox-hunt-web
@@ -254,51 +217,17 @@ groups:
           - { label: Open, url: "https://lc-linkous.github.io/fox-hunt-web/" }
           - { label: Source, url: "https://github.com/LC-Linkous/fox-hunt-web" }
           - { label: Changelog, url: "https://github.com/LC-Linkous/fox-hunt-web/blob/main/CHANGELOG.md" }
-        body: |-
-          A receiver for the DC34 fox, a Seeed XIAO ESP32-C3 driving a NiceRF
-          SA868, built as a public demonstration of fox hunting: one fox
-          transmits, a second fox reflashed as a receiver is plugged into a
-          laptop, and the number climbs as you walk toward the first. Tune 2 m
-          or 70 cm, watch signal strength live, scan a channel list for the one
-          with a fox on it, decode a fox's Morse ID and SSTV pictures, and log
-          it all to CSV. It shows how hunting works; it is not a calibrated
-          direction finder.
-
-          Beyond the signal meter, it does the things a hunter actually wants:
-          an autoseek that steps a channel list and stops where a signal rises
-          above that channel's own learned noise floor; cycle timing that
-          watches threshold crossings to work out how long the fox keys and how
-          often, then counts down to the next burst; and a bearing capture,
-          where you hold a button, turn through a circle with a directional
-          antenna, and get a lobe center on a polar chart, with two captures
-          from different places giving a fix. The Hunt tab collapses everything
-          into one phone-width column for walking with a yagi, the Setup tab
-          installs the fox firmware over CircuitPython's REPL, and a service
-          worker keeps the page working offline after one visit.
-
-          A fox that keys a bare carrier for its Morse ID can be decoded on the
-          receiving fox itself: with the squelch wire connected, the firmware
-          times the carrier edges and the page shows the text, with no sound
-          card or audio path. A squelch-timing test measures how fast that
-          wire opens and closes, and so the fastest Morse it can follow. The
-          audio decoders (tone and carrier-keyed Morse, and SSTV in Martin,
-          Scottie, and Robot36) run on any receiver through a USB sound card,
-          with an audio waterfall showing what they hear, so a handheld tuned
-          to the fox gets you the ID and the pictures with nothing soldered.
-
-          Transmit ships off: the firmware is receive-only by default, and
-          enabling it puts keying behind a stored callsign, a per-session arm,
-          and a hardware deadline on every key-down. Keying lives on its own
-          Transmit tab, with a one-click demo beacon and a TX tag in the top
-          bar that shows what is on the air from every tab. A license is needed
-          to transmit; none is needed to receive.
-        tested: >-
-          *Status:* written and tested against the simulated fox and
-          synthesized audio. Not yet run against a real fox; the in-page
-          installer is unproven on hardware. A laptop is the demo platform:
-          Android Chrome works over USB-OTG on some phones and cables but is
-          not yet reliable. iOS has no Web Serial, so iPhones get the audio
-          decoders, the simulated fox, and session replay.
+        body: >-
+          A receiver for the DC34 fox (a Seeed XIAO ESP32-C3 driving a NiceRF
+          SA868), built to demonstrate fox hunting: one fox transmits, a second fox
+          flashed as a receiver plugs into a laptop, and the signal strength climbs
+          as you walk toward the first. It scans 2 m and 70 cm for an active fox,
+          times its transmit cycle, captures bearings on a polar chart, and decodes
+          Morse IDs, either on the receiving fox from its squelch line or from audio
+          along with SSTV pictures. The audio decoders work with any receiver
+          through a USB sound card. Transmit is off by default and, once enabled,
+          sits behind a stored callsign, a per-session arm, and a key-down time
+          limit. It is a demonstration, not a calibrated direction finder.
 
   - id: teaching-instruments
     name: Teaching instruments
@@ -359,3 +288,29 @@ groups:
           responsive, the full state of every tab is encoded in the URL so a
           configuration can be handed to students as a link, and a set of
           closed-form benchmarks runs before each deploy.
+
+      - id: signal-modulation-lab
+        name: Signals & Modulation Lab
+        alt: "Signals & Modulation Lab"
+        summary: Communication-systems simulations, from AM and FM to OFDM and LoRa.
+        features:
+          - Eleven tabs, from AM and the superhet to OFDM and LoRa
+          - Type a message and follow it through the modulator, the channel, and back to text
+          - Listen to the modulation, moved into the audio band
+          - Assignment links with an instructor's note, optionally locked
+          - Checked against an independent NumPy/SciPy reference
+        hardware: None; simulation only
+        browser: Any modern browser
+        links:
+          - { label: Open, url: "https://interactive-hardware-interfacing.github.io/signal-modulation-lab/" }
+          - { label: Source, url: "https://github.com/interactive-hardware-interfacing/signal-modulation-lab" }
+        body: >-
+          A teaching reference for an introduction to signals and basic communications: 
+          analog modulation, demodulation in
+          noise, a superheterodyne AM receiver, digital modulation and BER, GFSK,
+          OFDM, spread spectrum (DSSS and LoRa), sampling, time and frequency, and
+          the FFT. An About page details the equations used for plotting. Several tabs
+          carry a typed message through the whole pipeling, so students watch text
+          become symbols, pass through noise, and come back possibly garbled. Every
+          view, noise included, can be shared as a link, and an assignment link
+          adds an instructor's note and can lock the controls to focus on specific setups.
