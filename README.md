@@ -15,7 +15,7 @@ View the main page here: https://lc-linkous.github.io/
 
 ## Data files
 * `_data/publications.yml`, `_data/news.yml` – source for the Publications page and the home page's "Latest paper" / "Latest news" cards. Newest first within each type; `date` (YYYY-MM-01 for month precision) decides what is "latest".
-* `_data/featured.yml` – the hand-picked "Featured project" and "Featured tool" cards on the home page.
+* `_data/featured.yml` – the three hand-picked image cards in the home page's top row (project, tool, demo). A card whose image file is missing shows the tools placeholder.
 * `_data/stats.yml` – GitHub and PyPI numbers for the home page. Written nightly by `.github/workflows/stats.yml` running `scripts/update_stats.py` (standard library only; `GITHUB_TOKEN` is the job token). Commits only when a number changes, then requests a Pages build. Run it on demand from the Actions tab ("Run workflow"). Do not edit by hand. Download counts exclude PyPI mirrors; stars and forks are summed over owned, non-fork repositories. The repos listed per-repo are those named in `featured.yml` plus `EXTRA_REPOS` in the script.
 
 ## Adding things

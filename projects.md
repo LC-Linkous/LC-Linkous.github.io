@@ -137,10 +137,10 @@ disabled by default and keying guarded by a stored callsign, a per-session arm,
 and a hardware deadline on every key-down.
 
 **[interactive-hardware-interfacing](https://github.com/interactive-hardware-interfacing)**
-demo firmware: CircuitPython for six ESP-NOW demos on the XIAO ESP32-C3, plus
-Arduino and CircuitPython builds for the LED I–V lab on an Adafruit ItsyBitsy
-M4, each written against a documented serial protocol and flashed from the
-browser. The demos themselves are under [Demos and interactive labs](#demos-and-interactive-labs).
+demo firmware: CircuitPython for six ESP-NOW demos and a wired-bus demo on the
+XIAO ESP32-C3, plus Arduino and CircuitPython builds for the LED I–V lab on an
+Adafruit ItsyBitsy M4, each written against a documented serial protocol and
+flashed from the browser. The demos themselves are under [Demos and interactive labs](#demos-and-interactive-labs).
 
 ---
 
@@ -235,23 +235,33 @@ need no hardware and run in any modern browser.
   and the FFT. Several tabs carry a typed message through the whole link and
   back to text, and every view, noise included, can be shared as a link. Also
   all simulation.
+- **[Analog Circuits Lab](https://interactive-hardware-interfacing.github.io/analog-circuits-lab/)**
+  ([source](https://github.com/interactive-hardware-interfacing/analog-circuits-lab)) —
+  simulations for a first analog electronics course, in seven tabs: rectifiers
+  and Zener, linear, and buck regulators; RC and RLC filters with Bode plots,
+  poles, and step responses; op-amp amplifiers with a real op-amp's
+  gain–bandwidth, slew rate, and rails; comparators and the Schmitt trigger;
+  and Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
+  up. Every tab draws its circuit. In testing; all simulation.
 
-**Wireless demos** — six short demos on Seeed XIAO ESP32-C3 boards using
-ESP-NOW, each isolating one idea. The page flashes the CircuitPython firmware
-and then shows what is happening over the air.
+**Wireless demos** — seven short demos on Seeed XIAO ESP32-C3 boards, each
+isolating one idea: six over ESP-NOW, and one on the wired buses a sensor uses
+before anything goes over the air. The page flashes the CircuitPython firmware
+and then shows what is happening on the air or on the wires.
 
 | Demo | What it shows | Boards |
 | --- | --- | --- |
 | [morse-key-demo](https://interactive-hardware-interfacing.github.io/morse-key-demo/) | Signaling and encoding; a keyboard mode needs no hardware at all | 1–2 |
 | [packet-inspector-demo](https://interactive-hardware-interfacing.github.io/packet-inspector-demo/) | What is inside a packet: a 32-byte frame, CRC, loss | 2 |
 | [wireless-address-demo](https://interactive-hardware-interfacing.github.io/wireless-address-demo/) | Unicast vs. broadcast, with acknowledgements | 4 |
+| [bus-protocol-demo](https://interactive-hardware-interfacing.github.io/bus-protocol-demo/) | UART, I²C, and SPI in slow motion on real pins, drawn as a timing diagram and decoded like a logic analyzer (in testing) | 1 |
 | [telemetry-demo](https://interactive-hardware-interfacing.github.io/telemetry-demo/) | Sensor data over the air (HC-SR04 range finder) | 2 |
 | [rssi-demo](https://interactive-hardware-interfacing.github.io/rssi-demo/) | Signal strength against distance and transmit power | 2 |
 | [espsdr-demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | The 2.4 GHz band as an SDR: spectrum, waterfall, I/Q, using ESPARGOS ESP-SDR firmware on the receiver (the full tool is [espsdr-web](/tools/#espsdr-web)) | 1–2 |
 
 The firmware side of these is under [Embedded and firmware](#embedded-and-firmware);
-the three labs also appear with the other browser instruments on
-[Tools](/tools/#teaching-instruments).
+the LED I–V, Intro EMF, and Signals & Modulation labs also appear with the
+other browser instruments on [Tools](/tools/#teaching-instruments).
 
 ---
 
