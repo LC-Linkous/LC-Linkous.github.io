@@ -3,8 +3,9 @@ layout: default
 nav: home
 ---
 {% comment %}
-  Home page. Cards come from _data/featured.yml (hand-picked),
-  _data/publications.yml and _data/news.yml (newest by date), and
+  Home page. Top row: three image cards from _data/featured.yml (hand-picked).
+  Second row: two text cards from
+  _data/publications.yml and _data/news.yml (newest by date). Numbers from
   _data/stats.yml (written nightly by the stats workflow). Posts are the
   newest five.
 {% endcomment %}
@@ -12,6 +13,9 @@ nav: home
 {% assign feat = site.data.featured %}
 {% assign proj_stats = stats.github.repos[feat.project.repo] %}
 {% assign tool_stats = stats.github.repos[feat.tool.repo] %}
+{% assign demo_stats = stats.github.repos[feat.demo.repo] %}
+{% assign placeholder = "/media/imgs/tools/placeholder.webp" %}
+{% assign demo_img = site.static_files | where: "path", feat.demo.image | first %}
 {% assign journals = site.data.publications | where: "type", "journal" %}
 {% assign confs = site.data.publications | where: "type", "conference" %}
 {% assign papers = journals | concat: confs | sort: "date" | reverse %}
@@ -34,7 +38,7 @@ nav: home
         <a href="/about/">About</a>.
       </p>
 
-      <div class="dash">
+      <div class="dash dash-3">
 
         <section class="card">
           <h2>Featured project</h2>
@@ -57,6 +61,23 @@ nav: home
           {% endif %}
           <p>{% for l in feat.tool.links %}<a href="{{ l.url }}">{{ l.text }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
         </section>
+
+        {% if feat.demo %}
+        <section class="card">
+          <h2>{{ feat.demo.heading | default: "Featured demo" }}</h2>
+          <a href="{{ feat.demo.url }}"><img src="{% if demo_img %}{{ feat.demo.image }}{% else %}{{ placeholder }}{% endif %}" alt="{{ feat.demo.image_alt }}"></a>
+          <h3><a href="{{ feat.demo.url }}">{{ feat.demo.name }}</a></h3>
+          <p>{{ feat.demo.blurb }}</p>
+          {% if demo_stats %}
+          <p class="meta">Updated {{ demo_stats.pushed_at | date: "%b %-d, %Y" }}{% if demo_stats.latest_release %} &middot; {{ demo_stats.latest_release }}{% endif %}</p>
+          {% endif %}
+          <p>{% for l in feat.demo.links %}<a href="{{ l.url }}">{{ l.text }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+        </section>
+        {% endif %}
+
+      </div>
+
+      <div class="dash dash-2">
 
         <section class="card">
           <h2>Latest paper</h2>
