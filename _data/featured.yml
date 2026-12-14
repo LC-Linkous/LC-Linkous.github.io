@@ -1,4 +1,7 @@
 # Hand-picked cards for the home page. Edit here to change what is featured.
+# Three image cards make the top row: project, tool, demo. `demo.heading` is
+# the small label above that card. If a card's image file does not exist yet,
+# the home page shows /media/imgs/tools/placeholder.webp in its place.
 # `repo` is owner/name on GitHub; the stats row and card metadata look it up
 # in _data/stats.yml (written nightly by the stats workflow).
 project:
@@ -34,3 +37,21 @@ tool:
       url: https://github.com/LC-Linkous/nanovna-web/blob/main/CHANGELOG.md
     - text: All tools »
       url: /tools/
+demo:
+  heading: Featured demo
+  name: espsdr-web
+  repo: LC-Linkous/espsdr-web
+  url: https://lc-linkous.github.io/espsdr-web/
+  image: /media/imgs/tools/espsdr-web.webp
+  image_alt: espsdr-web showing a 2.4 GHz spectrum and waterfall with decoded packets
+  blurb: >-
+    An ESP32 board as a 2.4 GHz software-defined radio in the browser:
+    spectrum, waterfall, and I/Q from a XIAO running ESP-SDR firmware, with
+    BLE, 802.15.4, and Wi-Fi packet decoding. Try it without hardware.
+  links:
+    - text: Open
+      url: https://lc-linkous.github.io/espsdr-web/
+    - text: Changelog
+      url: https://github.com/LC-Linkous/espsdr-web/blob/main/CHANGELOG.md
+    - text: Demos »
+      url: /projects/#demos-and-interactive-labs

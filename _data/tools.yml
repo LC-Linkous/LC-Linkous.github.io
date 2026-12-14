@@ -235,8 +235,8 @@ groups:
       From the
       [interactive-hardware-interfacing](https://interactive-hardware-interfacing.github.io/)
       collection of lab instruments and demos for undergraduate electronics and
-      wireless courses. The six ESP-NOW wireless demos from the same collection
-      are on [Projects](/projects/#demos-and-interactive-labs).
+      wireless courses. The wireless and wired-bus demos from the same
+      collection are on [Projects](/projects/#demos-and-interactive-labs).
     tools:
       - id: led-iv-lab
         name: LED I–V Lab
