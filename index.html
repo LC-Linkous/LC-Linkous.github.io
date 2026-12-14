@@ -74,10 +74,12 @@ nav: home
       </div>
 
       {% if stats.github %}
+      {% assign pypi_month = 0 %}
+      {% for pkg in stats.pypi %}{% assign pypi_month = pypi_month | plus: pkg[1].last_month %}{% endfor %}
       <ul class="stats">
-        <li><b>{{ stats.github.public_repos }}</b><span>public repositories</span></li>
         {% if stats.github.total_stars %}<li><b>&#9733; {{ stats.github.total_stars }} &middot; {{ stats.github.total_forks }}</b><span>stars &middot; forks</span></li>{% endif %}
-        {% if stats.pypi.tsapython %}<li><b>{{ stats.pypi.tsapython.last_month }}</b><span>tsapython downloads, last 30 days</span></li>{% endif %}
+        {% if stats.pypi %}<li><b>{{ pypi_month }}</b><span>downloads last 30 days, {{ stats.pypi.size }} PyPI packages</span></li>{% endif %}
+        <li><b>{{ papers.size }}</b><span>publications</span></li>
         <li><b>{{ stats.github.most_recent_push.repo | split: "/" | last }}</b><span>most recently updated, {{ stats.github.most_recent_push.pushed_at | date: "%b %-d" }}</span></li>
       </ul>
       {% endif %}
