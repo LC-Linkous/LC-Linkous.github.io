@@ -44,7 +44,7 @@ nav: publications
     <h3 id="{{ parts[0] }}">{{ parts[1] }}</h3>
       <ol>
       {% for p in items %}
-        <li>{{ p.citation }}</li>
+        <li>{{ p.citation }}{% if p.related %} <span class="pub-related">{% for r in p.related %}[<a href="{{ r.url }}">{{ r.text }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}</span>{% endif %}</li>
       {% endfor %}
       </ol>
       {% endif %}
