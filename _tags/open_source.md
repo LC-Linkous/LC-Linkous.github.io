@@ -1,4 +1,4 @@
 ---
 layout: tags
-tag-name: open source
+tag-name: open_source
 ---

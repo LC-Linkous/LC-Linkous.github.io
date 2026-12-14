@@ -1,4 +1,4 @@
 ---
 layout: tags
-tag-name: machine learning
+tag-name: machine_learning
 ---
