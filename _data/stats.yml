@@ -2,11 +2,11 @@
 # (nightly). Do not edit by hand; edits are overwritten on the next run.
 # Download counts exclude PyPI mirrors. Stars and forks are summed over
 # repositories the user owns that are not themselves forks.
-updated: '2026-12-13'
+updated: '2026-12-15'
 github:
   user: 'LC-Linkous'
   public_repos: 50
-  total_stars: 65
+  total_stars: 62
   total_forks: 15
   active_90d: 22
   most_recent_push:
@@ -25,6 +25,12 @@ github:
       pushed_at: '2026-12-12'
       latest_release: null
       latest_release_date: null
+    LC-Linkous/espsdr-web:
+      stars: 0
+      forks: 0
+      pushed_at: '2026-12-08'
+      latest_release: 'firmware-sniffer'
+      latest_release_date: '2026-12-08'
     LC-Linkous/tinysa-web:
       stars: 1
       forks: 0
@@ -52,13 +58,13 @@ github:
 pypi:
   tsapython:
     version: '4.0.0'
-    last_month: 93
+    last_month: 84
     total: 1157
   nvnapython:
     version: '2.0.1'
-    last_month: 26
-    total: 311
+    last_month: 23
+    total: 306
   hackrfpy:
     version: '1.2.0'
-    last_month: 187
-    total: 849
+    last_month: 138
+    total: 729
