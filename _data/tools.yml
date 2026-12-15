@@ -269,7 +269,7 @@ groups:
         alt: "Intro EMF Lab"
         summary: Field simulators for an introductory electromagnetism course.
         features:
-          - "A tab per topic: charges, Gauss's law, capacitors, magnetic fields, transmission lines, FDTD, and a sandbox"
+          - "Thirty-six tabs: charges, Gauss's law, capacitors, magnetic fields, induction, transmission lines, waveguides, antennas, FDTD, and a sandbox"
           - Governing equations beside every plot
           - Every tab's state shareable as a link
           - Checked against closed-form benchmarks before each deploy
@@ -281,9 +281,10 @@ groups:
         body: >-
           Browser-based field simulators for an introductory electromagnetism
           course, in one static page with a tab per topic: point and line
-          charges in 2D and 3D, Gauss's law, capacitors, conduction, dielectric
-          interfaces, magnetic fields, inductors, transmission lines, FDTD, and
-          a sandbox, each with its governing equations shown beside the plot.
+          charges in 2D and 3D, Gauss's law, images, capacitors, conduction,
+          dielectric interfaces, magnetic fields, induction, transmission lines
+          and the Smith chart, plane waves, waveguides, antennas, FDTD, and a
+          sandbox (thirty-six tabs in all), each with its governing equations shown beside the plot.
           The relaxation solver runs in a web worker so the page stays
           responsive, the full state of every tab is encoded in the URL so a
           configuration can be handed to students as a link, and a set of
@@ -310,7 +311,58 @@ groups:
           noise, a superheterodyne AM receiver, digital modulation and BER, GFSK,
           OFDM, spread spectrum (DSSS and LoRa), sampling, time and frequency, and
           the FFT. An About page details the equations used for plotting. Several tabs
-          carry a typed message through the whole pipeling, so students watch text
+          carry a typed message through the whole pipeline, so students watch text
           become symbols, pass through noise, and come back possibly garbled. Every
           view, noise included, can be shared as a link, and an assignment link
           adds an instructor's note and can lock the controls to focus on specific setups.
+
+      - id: analog-circuits-lab
+        name: Analog Circuits Lab
+        alt: "Analog Circuits Lab"
+        summary: First-course analog electronics, from rectifiers to oscillators.
+        features:
+          - "Seven tabs: rectifiers, regulators, RC / RLC filters, op-amps, comparators, and two oscillator tabs"
+          - Every tab draws its circuit
+          - A real op-amp with gain–bandwidth, slew rate, and rails
+          - Oscillators that start up from a tiny kick
+          - Checked against an independent NumPy/SciPy reference
+        hardware: None; simulation only
+        browser: Any modern browser
+        links:
+          - { label: Open, url: "https://interactive-hardware-interfacing.github.io/analog-circuits-lab/" }
+          - { label: Source, url: "https://github.com/interactive-hardware-interfacing/analog-circuits-lab" }
+        body: >-
+          Simulations for a first analog electronics course. AC to DC with
+          half-wave, centre-tapped, and bridge rectifiers, then Zener, linear,
+          and buck-converter regulators; RC and RLC filters with Bode plots,
+          poles and zeros, and step responses; op-amp amplifiers, integrators,
+          and differentiators with a real op-amp's gain–bandwidth, slew rate, and
+          rails beside the ideal one; comparators and the Schmitt trigger; and
+          Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
+          up. Every view can be shared as a link.
+
+      - id: rf-propagation-lab
+        name: RF Propagation Lab
+        alt: "RF Propagation Lab"
+        summary: The link budget term by term, from noise to fading.
+        features:
+          - "Seven tabs: budget, noise, free space, ground, terrain, fading, and systems"
+          - AM, FM, ham HF, LoRa, and Wi-Fi budgets side by side
+          - A Simple / Full switch that shows how wrong the textbook model is
+          - Assignment links with an instructor's note
+          - Checked against an independent NumPy/SciPy reference
+        hardware: None; simulation only
+        browser: Any modern browser
+        links:
+          - { label: Open, url: "https://interactive-hardware-interfacing.github.io/rf-propagation-lab/" }
+          - { label: Source, url: "https://github.com/interactive-hardware-interfacing/rf-propagation-lab" }
+        body: >-
+          How a radio signal gets from one antenna to another, built around the
+          link budget, with each tab adding or explaining one term: the whole
+          cascade as a waterfall; kTB, noise figure, and the external noise that
+          takes over below 30 MHz; free-space loss and effective aperture;
+          two-ray ground reflection; terrain with Earth bulge, Fresnel-zone
+          clearance, and knife-edge diffraction; and Rayleigh, Rician, and
+          lognormal fading with diversity. The Systems tab fills the same budget
+          in for AM, FM, ham HF, LoRa, and Wi-Fi, which is where their spread in
+          range comes from.

@@ -220,10 +220,12 @@ need no hardware and run in any modern browser.
   build as a swap-in; exports CSV for the lab report.
 - **[Intro EMF Lab](https://interactive-hardware-interfacing.github.io/intro-emf-lab/)**
   ([source](https://github.com/interactive-hardware-interfacing/intro-emf-lab)) —
-  browser field simulators for an introductory electromagnetism course: point
-  and line charges in 2D and 3D, Gauss's law, capacitors, conduction, dielectric
-  interfaces, magnetic fields, inductors, transmission lines, an FDTD tab, and
-  a free sandbox, each with its equations alongside. A relaxation solver runs
+  thirty-six browser field simulators for an introductory electromagnetism
+  course: point and line charges in 2D and 3D, Gauss's law, images, capacitors
+  and dielectrics, conduction, Biot–Savart and Ampère's law, induction and
+  coupled coils, transmission lines and the Smith chart, plane waves,
+  waveguides, antennas, an FDTD tab, and a free sandbox, each with its
+  equations alongside. A relaxation solver runs
   off the main thread, every tab's state lives in the URL so a configuration
   can be shared as a link, and closed-form benchmarks gate each deploy. No
   hardware involved; this one is all simulation.
@@ -243,6 +245,15 @@ need no hardware and run in any modern browser.
   gain–bandwidth, slew rate, and rails; comparators and the Schmitt trigger;
   and Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
   up. Every tab draws its circuit. In testing; all simulation.
+- **[RF Propagation Lab](https://interactive-hardware-interfacing.github.io/rf-propagation-lab/)**
+  ([source](https://github.com/interactive-hardware-interfacing/rf-propagation-lab)) —
+  how a radio signal gets from one antenna to another, built around the link
+  budget with one tab per term: the budget as a waterfall, noise and noise
+  figure, free-space loss, two-ray ground reflection, terrain with Fresnel-zone
+  clearance and knife-edge diffraction, and fading with diversity, then AM, FM,
+  ham HF, LoRa, and Wi-Fi budgets side by side. A *Simple / Full* switch shows
+  how far the textbook model is off. Measured data (including `rssi-demo`
+  CSVs), skywave, and beacons are next; all simulation.
 
 **Wireless demos** — seven short demos on Seeed XIAO ESP32-C3 boards, each
 isolating one idea: six over ESP-NOW, and one on the wired buses a sensor uses
@@ -260,8 +271,9 @@ and then shows what is happening on the air or on the wires.
 | [espsdr-demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | The 2.4 GHz band as an SDR: spectrum, waterfall, I/Q, using ESPARGOS ESP-SDR firmware on the receiver (the full tool is [espsdr-web](/tools/#espsdr-web)) | 1–2 |
 
 The firmware side of these is under [Embedded and firmware](#embedded-and-firmware);
-the LED I–V, Intro EMF, and Signals & Modulation labs also appear with the
-other browser instruments on [Tools](/tools/#teaching-instruments).
+the LED I–V, Intro EMF, Signals & Modulation, Analog Circuits, and RF
+Propagation labs also appear with the other browser instruments on
+[Tools](/tools/#teaching-instruments).
 
 ---
 

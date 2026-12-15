@@ -31,7 +31,7 @@ For research and testing, files can also move between the library and web browse
   <img src="/media/imgs/tools/nanovna-web.webp" alt="nanoVNA Web: sweep controls in the sidebar, an S11 trace with markers, and the device console below">
 </figure>
 
-A front end for the NanoVNA-F V2 and F V3. It shows |S<sub>11</sub>| and |S<sub>21</sub>| in dB, SWR, phase, a Smith chart, and a rolling waterfall of the magnitude history, with markers reading frequency, SWR, and R + jX at each point. SOLT calibration is step-through and runs *on the device*: the page sends the commands and shows what it last sent, so the result is the device's own calibration, exactly as if you had stepped through it on the touchscreen. Electrical delay is the same.
+A front end for the NanoVNA-F V2 and F V3. It shows &#124;S<sub>11</sub>&#124; and &#124;S<sub>21</sub>&#124; in dB, SWR, phase, a Smith chart, and a rolling waterfall of the magnitude history, with markers reading frequency, SWR, and R + jX at each point. SOLT calibration is step-through and runs *on the device*: the page sends the commands and shows what it last sent, so the result is the device's own calibration, exactly as if you had stepped through it on the touchscreen. Electrical delay is the same.
 
 The feature I use most is the least impressive one: a **CW meter** that reads out a single frequency as one large number, for trimming an antenna while you watch SWR fall. The exports are CSV, Touchstone `.s1p` and `.s2p` for anything downstream (a simulator, a matching-network tool, nanoVNA_python), and PNGs of the plots. It will also pull a screenshot of the instrument's own screen over the same cable, which is handy for recording data.
 
