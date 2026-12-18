@@ -76,6 +76,16 @@ Firefox and Safari run the demo modes, and Firefox runs hackrf-web through its b
 {{ tool.body | markdownify }}
 {% if tool.tested %}<p class="tool-tested">{{ tool.tested | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
   </div>
+  {% if tool.gallery %}
+  <div class="hw-gallery">
+    {% for g in tool.gallery %}
+    <figure>
+      <a href="/media/imgs/tools/{{ g.file }}"><img src="/media/imgs/tools/{{ g.file }}" alt="{{ g.alt | escape }}" loading="lazy"></a>
+      {% if g.caption %}<figcaption>{{ g.caption | escape }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
 </section>
 {% endfor %}
 {% endfor %}

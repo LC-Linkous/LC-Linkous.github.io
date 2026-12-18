@@ -5,6 +5,7 @@
 #   id          anchor on the page (/tools/#id); keep stable, other pages link to it
 #   name        heading
 #   image       path under /media/imgs/tools/; omit to show the placeholder
+#   gallery     optional: more pictures under the write-up (file, alt, caption)
 #   alt         alt text for the image
 #   summary     one line for the card at the top
 #   features    short list beside the image
@@ -137,7 +138,8 @@ groups:
 
       - id: espsdr-web
         name: espsdr-web
-        alt: "espsdr-web"
+        image: espsdr-web.webp
+        alt: "espsdr-web connected to an ESP32-C5: a 2.4 GHz spectrum from 2425 to 2505 MHz with Wi-Fi channels 6 and 11 marked, and a waterfall below"
         summary: Browser SDR and packet decoder for ESP32 boards running ESP-SDR.
         features:
           - Spectrum, waterfall, time domain, and I/Q from short bursts
@@ -177,7 +179,8 @@ groups:
     tools:
       - id: fox-bench
         name: fox-bench
-        alt: "fox-bench"
+        image: fox-bench.webp
+        alt: "fox-bench in demo mode on the Callsign and ID step: the callsign message, Morse speed and tone, and a preview of the ID as Morse and as a keying trace"
         summary: Workbench for configuring, flashing, and logging fox transmitters.
         features:
           - Configure a fox in a form, then hear and see its transmission
@@ -199,6 +202,10 @@ groups:
           building more than one at a time. The firmware behind it, `foxlib`
           (CircuitPython) and `foxlib-c` (C, shipped as UF2), is described on
           [Projects](/projects/#embedded-and-firmware).
+        gallery:
+          - file: fox-bench-tx-preview.webp
+            alt: "fox-bench transmission preview: a 48-second keying trace of the Morse ID followed by Auld Lang Syne, and an estimated FM spectrum at 146.565 MHz with a Carson bandwidth of 14.8 kHz inside the 25 kHz channel"
+            caption: "Previewing a whole transmission: the ID and song as the fox will key them, and an estimate of the FM signal's spectrum against the channel."
 
       - id: fox-hunt-web
         name: fox-hunt-web

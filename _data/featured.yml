@@ -43,7 +43,7 @@ demo:
   repo: LC-Linkous/espsdr-web
   url: https://lc-linkous.github.io/espsdr-web/
   image: /media/imgs/tools/espsdr-web.webp
-  image_alt: espsdr-web showing a 2.4 GHz spectrum and waterfall with decoded packets
+  image_alt: "espsdr-web connected to an ESP32-C5: a 2.4 GHz spectrum from 2425 to 2505 MHz with Wi-Fi channels 6 and 11 marked, and a waterfall below"
   blurb: >-
     An ESP32 board as a 2.4 GHz software-defined radio in the browser:
     spectrum, waterfall, and I/Q from a XIAO running ESP-SDR firmware, with
