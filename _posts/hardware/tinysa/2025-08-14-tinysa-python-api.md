@@ -3,6 +3,8 @@ layout: post
 title: "A Python API for the tinySA"
 summary: "A quick look at an in-progress Python library for the tinySA line of devices that started as part of a conference project"
 tags: [tinysa, python, hardware, open_source]
+image: /media/imgs/share/tinysa-web.jpg
+image_alt: "tinySA Web showing a spectrum, a waterfall, peak history, and the signal generator"
 ---
 
 <div class="justified-content" markdown="1">

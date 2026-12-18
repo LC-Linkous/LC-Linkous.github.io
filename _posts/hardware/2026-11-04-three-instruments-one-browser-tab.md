@@ -3,6 +3,8 @@ layout: post
 title: "Three Benchtop Instruments, From a Browser Tab"
 summary: "nanoVNA Web, tinySA Web, and hackrf-web: browser front ends for three pieces of RF test gear, and the Python libraries they share a protocol with."
 tags: [tools, python, hardware, sdr, tinysa, open_source]
+image: /media/imgs/share/three-instruments.jpg
+image_alt: "nanoVNA Web, tinySA Web, and hackrf-web, each showing a sweep from its device"
 ---
 
 <div class="justified-content" markdown="1">

@@ -3,6 +3,8 @@ layout: post
 title: "Optimizers and the Objective Function Benchmark Set"
 summary: "How the optimizer collection behind AntennaCAT is structured, why every optimizer is a state machine with the same three calls, and what the objective function suite is for."
 tags: [optimization, programming, examples, antennacat, python]
+image: /media/imgs/share/optimizer-himmelblau.jpg
+image_alt: "3D surface and contour plot of Himmelblau's function, with four minima visible"
 ---
 
 <div class="justified-content" markdown="1">

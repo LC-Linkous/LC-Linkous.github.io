@@ -3,6 +3,8 @@ layout: post
 title: "Five Things to Do with a tinySA and tsapython"
 summary: "Exploring the tinySA and tsapython features: on-screen traces, scans off the screen, scan vs. scanraw, cleaning up a firmware artifact, and a waterfall."
 tags: [tinysa, python, hardware, examples, open_source]
+image: /media/imgs/share/tinysa-waterfall.jpg
+image_alt: "A tinySA waterfall of fifty scans from 1 to 3 GHz, with the latest scan below it"
 ---
 
 <div class="justified-content" markdown="1">
