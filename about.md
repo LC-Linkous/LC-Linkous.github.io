@@ -3,6 +3,7 @@ layout: page
 title: About
 nav: about
 permalink: /about/
+description: "Lauren Linkous: electrical engineer and research scientist at VCU working in computational electromagnetics, machine-learning-assisted optimization, and embedded device security."
 ---
 
 I am an electrical engineer and research scientist in the College of
@@ -20,7 +21,7 @@ front ends and Python libraries for the RF test equipment I use, each with a
 simulated device built in so that the tools can be used and taught with whether
 or not the hardware is on the desk.
 
-Teaching ties both of these together. I run the medical device security testbed
+Teaching ties both of these together. I run the [medical device security testbed](/hardware/#vcumedsec-testbed)
 in the college, where student researchers learn hardware interfacing, firmware
 extraction, and reverse engineering on real equipment, and much of the public
 material here is the open half of units built for courses. Several of the lab

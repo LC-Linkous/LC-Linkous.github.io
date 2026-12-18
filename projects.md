@@ -3,6 +3,7 @@ layout: page
 title: Projects
 nav: projects
 permalink: /projects/
+description: "Research software, embedded firmware, teaching demos, and community projects, each linked to a repository with something you can run."
 ---
 
 Research software, optimizers, Python libraries, firmware, course material,

@@ -1,10 +1,16 @@
 title: lc-linkous.github.io
 description: >-
-  not-a-blog with tutorials/examples for projects shared on GitHub that have
-  additional hardware or physical components. Academic research and project
-  highlights included
+  Lauren Linkous: electrical engineer and research scientist at VCU working in
+  computational electromagnetics, machine-learning-assisted antenna
+  optimization, and embedded device security, with the open-source
+  instruments, teaching labs, and hardware built along the way.
 url: "https://lc-linkous.github.io"
 author: Lauren Linkous
+
+# Default link-preview image (pages can set `image:` and `image_alt:` instead).
+# 1200x630 JPEG: the size LinkedIn, Slack, and others expect.
+share_image: /media/imgs/share/site-card.jpg
+share_image_alt: Fabricated cat-shaped Wi-Fi antennas designed with AntennaCAT
 
 # GitHub Pages injects jekyll-theme-primer when no theme is set; declare it so
 # the dependency is visible. Every layout this site uses (default, post, tags)
@@ -16,6 +22,7 @@ markdown: kramdown
 plugins:
   - jekyll-feed
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 # Post URLs depend only on the filename slug (the part after the date), not
 # on the folder a post is filed in. Folders under _posts/ are for your own

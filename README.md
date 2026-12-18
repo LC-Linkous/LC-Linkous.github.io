@@ -8,6 +8,8 @@ View the main page here: https://lc-linkous.github.io/
 
 ## Layout notes
 * `_layouts/default.html` – site chrome (header, nav, sidebar). Pages set `title:` and `nav:` (home, projects, tools, hardware, posts, publications, about) in front matter; `nav` controls the highlighted menu item.
+* Link previews and search snippets: each page sets a one-line `description:` in front matter (posts use `summary:`); pages without one fall back to `description` in `_config.yml`. The preview image is `share_image` in `_config.yml` (a 1200×630 JPEG in `media/imgs/share/`); a page can set its own `image:` and `image_alt:`. Use JPEG or PNG for these, not WebP.
+* `404.html` – the page-not-found page. `jekyll-sitemap` builds `sitemap.xml`; pages with `sitemap: false` (the 404 page, redirects) are left out.
 * `_layouts/page.html` – wraps markdown pages (`tools.md`, `projects.md`, `about.md`) in the same article structure as the HTML pages. Set `title:`, `nav:` and `permalink:` in front matter; no H1 in the body.
 * `_layouts/post.html` – wraps posts in `_posts/`. Posts are highlighted under Posts automatically.
 * `_layouts/tags.html` – renders `_tags/<tag>.md` as an archive of posts whose `tags:` list contains `tag-name`. Add a new tag by adding a `_tags/<tag>.md` stub with `tag-name: <tag>`.
