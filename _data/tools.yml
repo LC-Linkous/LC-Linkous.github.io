@@ -410,7 +410,8 @@ groups:
 
       - id: control-systems-lab
         name: Control Systems Lab
-        alt: "Control Systems Lab"
+        image: control-systems-lab-cornering.webp
+        alt: "Control Systems Lab, cornering: a car taking a 50 m wet curve at 55 km/h, its path around the curve, and the result against the textbook limit of 61.8 km/h"
         summary: Feedback and control, from cruise control to model predictive control.
         features:
           - "Seventeen tabs: feedback basics, PID, analysis, model predictive control, and vehicles on a track"
@@ -435,10 +436,18 @@ groups:
           grip limit, pure-pursuit and Stanley steering around a lap, and speed
           planning from the track's curvature. Every tab has a challenge with an
           automatic check, and every setup can be shared as a link.
+        gallery:
+          - file: control-systems-lab-pid-servo.webp
+            alt: "A motor's shaft angle ringing around a 90 degree target after a step, with a load added at 0.8 seconds"
+            caption: "PID on a motor's shaft angle: a lightly damped tune ringing around the 90° target, with a load added partway through."
+          - file: control-systems-lab-rc-step.webp
+            alt: "The step response of an RC circuit's capacitor voltage, marked at one, two, three, and five time constants"
+            caption: "A first-order step response: the capacitor voltage at one, two, three, and five time constants."
 
       - id: rf-propagation-lab
         name: RF Propagation Lab
-        alt: "RF Propagation Lab"
+        image: rf-propagation-lab-path-profile.webp
+        alt: "RF Propagation Lab: a 30 km path profile over terrain with the Earth's bulge, the ray between the two antennas, and its first Fresnel zone"
         summary: The link budget term by term, from noise to fading.
         features:
           - "Seven tabs: budget, noise, free space, ground, terrain, fading, and systems"
@@ -461,3 +470,10 @@ groups:
           lognormal fading with diversity. The Systems tab fills the same budget
           in for AM, FM, ham HF, LoRa, and Wi-Fi, which is where their spread in
           range comes from.
+        gallery:
+          - file: rf-propagation-lab-man-made-noise.webp
+            alt: "Man-made noise from city to quiet rural against frequency, from 100 kHz to 10 GHz, with galactic noise and a 9 dB receiver noise line"
+            caption: "Man-made noise by environment, with galactic noise and the receiver's own noise figure: above the crossover, the receiver sets the floor."
+          - file: rf-propagation-lab-atmospheric-noise.webp
+            alt: "Atmospheric noise from 10 kHz to 30 MHz with its spread over the hours, against quiet rural man-made noise and galactic noise through the ionosphere"
+            caption: "Below 30 MHz: atmospheric noise and its spread over the hours, with galactic noise cut off below the night-time foF2."
