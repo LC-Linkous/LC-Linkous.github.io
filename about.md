@@ -81,5 +81,4 @@ are collected at
 
 Project documentation, write-ups, and a running record of what I am building.
 Everything here is open source unless it says otherwise; licenses are on the
-individual repositories. The [Bookshelf](/bookshelf) is an annotated shelf of
-references I actually reach for (constantly being updated).
+individual repositories.
