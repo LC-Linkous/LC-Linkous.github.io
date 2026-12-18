@@ -273,7 +273,8 @@ groups:
 
       - id: intro-emf-lab
         name: Intro EMF Lab
-        alt: "Intro EMF Lab"
+        image: intro-emf-lab-capacitors.webp
+        alt: "Intro EMF Lab, Capacitors tab: the potential and electric field around two circular plates, with equipotential lines, beside the capacitor's settings and the probe readout"
         summary: Field simulators for an introductory electromagnetism course.
         features:
           - "Thirty-six tabs: charges, Gauss's law, capacitors, magnetic fields, induction, transmission lines, waveguides, antennas, FDTD, and a sandbox"
@@ -296,10 +297,18 @@ groups:
           responsive, the full state of every tab is encoded in the URL so a
           configuration can be handed to students as a link, and a set of
           closed-form benchmarks runs before each deploy.
+        gallery:
+          - file: intro-emf-lab-point-charges.webp
+            alt: "Intro EMF Lab, Point charges tab: four charges with the potential as a color map and electric field arrows, beside the charge table and the probe values"
+            caption: "Point charges: up to four charges, exact Coulomb superposition, with the potential and field at any probed point."
+          - file: intro-emf-lab-smith-chart.webp
+            alt: "Intro EMF Lab, Smith chart tab: a 60 minus j80 ohm load on a 50 ohm line, with the SWR circle, the walk toward the generator, and both single-stub matching solutions"
+            caption: "Smith chart: a load walked toward the generator, with both single-stub matching solutions worked out beside it."
 
       - id: signal-modulation-lab
         name: Signals & Modulation Lab
-        alt: "Signals & Modulation Lab"
+        image: signal-modulation-lab-qpsk.webp
+        alt: "Signals & Modulation Lab: a QPSK constellation with noisy received symbols around the four ideal points, the transmitted I and Q waveforms for a typed message, and an eye diagram after the matched filter"
         summary: Communication-systems simulations, from AM and FM to OFDM and LoRa.
         features:
           - Eleven tabs, from AM and the superhet to OFDM and LoRa
@@ -322,10 +331,18 @@ groups:
           become symbols, pass through noise, and come back possibly garbled. Every
           view, noise included, can be shared as a link, and an assignment link
           adds an instructor's note and can lock the controls to focus on specific setups.
+        gallery:
+          - file: signal-modulation-lab-am-fm-psk.webp
+            alt: "AM, FM, and PSK side by side: for each, the message, the carrier, and the modulated signal, with the AM envelope and the PSK phase flips marked"
+            caption: "AM, FM, and PSK side by side: the message, the carrier, and the signal each one makes."
+          - file: signal-modulation-lab-am.webp
+            alt: "AM in detail: the message, the modulated signal with its envelope, the line spectrum with its 2 kHz bandwidth, and a flat instantaneous frequency"
+            caption: "AM in detail: the envelope follows the message, the spectrum shows the carrier and two sidebands, and the frequency stays put."
 
       - id: analog-circuits-lab
         name: Analog Circuits Lab
-        alt: "Analog Circuits Lab"
+        image: analog-circuits-lab-rectifier.webp
+        alt: "Analog Circuits Lab: a bridge rectifier with a reservoir capacitor, its output voltage over three mains cycles, the diode current pulses, and ripple against capacitance compared with the textbook formula"
         summary: First-course analog electronics, from rectifiers to oscillators.
         features:
           - "Seven tabs: rectifiers, regulators, RC / RLC filters, op-amps, comparators, and two oscillator tabs"
@@ -347,10 +364,18 @@ groups:
           rails beside the ideal one; comparators and the Schmitt trigger; and
           Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
           up. Every view can be shared as a link.
+        gallery:
+          - file: analog-circuits-lab-rlc-filter.webp
+            alt: "An RLC low-pass filter: the circuit, its two poles in the s-plane, and the gain and phase against frequency"
+            caption: "RLC low-pass: the circuit, its poles in the s-plane, and the gain and phase against frequency."
+          - file: analog-circuits-lab-comparator.webp
+            alt: "A comparator with a single threshold: the circuit, output against input, and a noisy sine input with an output that chatters at each crossing"
+            caption: "Comparator with one threshold: noise on the input makes the output chatter at every crossing."
 
       - id: digital-logic-lab
         name: Digital Logic Lab
-        alt: "Digital Logic Lab"
+        image: digital-logic-lab-state-machine.webp
+        alt: "Digital Logic Lab: a Moore state machine for a robot that backs up and turns when it bumps into something, with its state diagram, the bumper inputs and wheel outputs, and the robot's path among obstacles"
         summary: An introduction to digital logic, from bits to a tiny CPU.
         features:
           - "Seventeen tabs: number representation, combinational and sequential logic, a simulated microcontroller, a tiny CPU, and a sandbox"
@@ -375,6 +400,13 @@ groups:
           CPU in the style of the SAP-1, clocked one step at a time, and a
           sandbox for building and checking circuits. Every tab has a challenge
           with an automatic check, and every setup can be shared as a link.
+        gallery:
+          - file: digital-logic-lab-uart.webp
+            alt: "A UART frame for the letter A at 9600 baud: the eight data bits, the waveform on the TX line with the start bit, data least significant bit first, and stop bit, and the bit time and frame length"
+            caption: "UART: the letter A on the wire, least significant bit first, with the points where the receiver samples each bit."
+          - file: digital-logic-lab-mux-decoder.webp
+            alt: "A 4:1 multiplexer passing input D0 to its output, and a 2:4 decoder with address 00 turning on output Y0"
+            caption: "A 4:1 multiplexer and a 2:4 decoder: toggle the select and address lines and see which path lights up."
 
       - id: control-systems-lab
         name: Control Systems Lab
