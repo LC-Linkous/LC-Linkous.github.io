@@ -125,8 +125,8 @@ plt.legend(); plt.show()
 ```
 
 <figure>
-  <img src="/media/imgs/posts/tinysa-ex4-filters.webp" alt="Three traces of the same sweep: raw with a sharp spike, median-filtered with the spike removed, and moving-average with the spike spread into a dip">
-  <figcaption>Raw, median-filtered, and moving-average versions of the same scan. The median filter removes the artifact; the moving average spreads it out.</figcaption>
+  <img src="/media/imgs/posts/tinysa-ex4-filters.webp" alt="Three traces of the same 1 to 3 GHz scan: raw, median-filtered, and moving-average, with the median filter following the signal peaks more closely than the moving average">
+  <figcaption>Raw, median-filtered, and moving-average versions of the same 1–3 GHz scan, from the library's example script. The median filter follows the real peaks; the moving average blunts them.</figcaption>
 </figure>
 
 The median filter is the right tool for isolated spikes: it drops the outlier and leaves the real signal alone. The moving average is included as a cautionary example, because it is the first thing most people reach for and it turns one bad sample into five slightly-wrong ones.
@@ -155,8 +155,8 @@ plt.show()
 ```
 
 <figure>
-  <img src="/media/imgs/posts/tinysa-ex5-waterfall.webp" alt="Waterfall plot with frequency on the x axis, scan number on the y axis, and power as colour">
-  <figcaption>Sixty one-second scans stacked into a waterfall.</figcaption>
+  <img src="/media/imgs/posts/tinysa-ex5-waterfall.webp" alt="Waterfall of fifty scans from 1 to 3 GHz, with frequency on the x axis, scan number on the y axis, and power as color, and the latest scan plotted below it">
+  <figcaption>Fifty scans from 1 to 3 GHz stacked into a waterfall, from the library's example script, which also plots the latest scan underneath.</figcaption>
 </figure>
 
 The README has a second version of this that redraws live as scans arrive, using matplotlib's animation support, and a sixth example that finds peaks in a range. The same loop, with `csv.writer` in place of `rows.append`, is how you log a measurement to a file for later; that example is in the README too.
