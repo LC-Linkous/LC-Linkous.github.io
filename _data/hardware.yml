@@ -1,0 +1,120 @@
+# Source for the Hardware page (hardware.html): the card grid at the top and the
+# full entries below are rendered from this list. Images live in
+# media/imgs/hardware/; an entry with no `image` shows the tools placeholder.
+#
+# Each item:
+#   id, name          anchor and title
+#   image, alt        the main picture (also the card thumbnail)
+#   summary           one line for the card
+#   features          short bullet points beside the picture
+#   facts             label/value pairs (role, parts, status, ...)
+#   links             label/url pairs; the first also appears on the card.
+#                     Leave out links that do not exist yet (no repo is fine).
+#   body              the write-up (markdown)
+#   gallery           more pictures below the write-up: file, alt, caption
+groups:
+  - id: builds
+    name: Hardware builds
+    intro: >-
+      Boards and builds I have designed, revised, or fabricated. The firmware
+      that runs on several of them is on
+      [Projects](/projects/#embedded-and-firmware), and the browser tools that
+      drive them are on [Tools](/tools/).
+    items:
+      - id: dc34-fox
+        name: DC34 fox transmitter
+        image: dc34-fox-board.webp
+        alt: "The DC34 fox transmitter board with the Ham Radio Village Fox Hunt shield badge"
+        caption: "The DC34 fox board with its Ham Radio Village Fox Hunt shield. Image from the HamRadioVillage/dc34fox repository."
+        summary: The transmitter for the Ham Radio Village Fox Hunt at DEF CON 34.
+        features:
+          - A small radio beacon for direction-finding practice
+          - Transmits a Morse ID and a short song on a loop
+          - Flashing, configuration, and legal-operation documentation for first-time hardware users
+        facts:
+          - { label: Role, value: "Updated the design, fabricated the boards, contest lead" }
+          - { label: Hardware, value: "Seeed XIAO ESP32-C3 and NiceRF SA868" }
+          - { label: Firmware, value: "Single-file CircuitPython" }
+          - { label: Event, value: "Ham Radio Village Fox Hunt, DEF CON 34" }
+        links:
+          - { label: Repository, url: "https://github.com/HamRadioVillage/dc34fox" }
+          - { label: Fox hunt write-ups, url: "https://github.com/HamRadioVillage/fox-hunt-writeups/tree/main/dc34" }
+          - { label: fox-bench, url: "/tools/#fox-bench" }
+          - { label: fox-hunt-web, url: "/tools/#fox-hunt-web" }
+        body: >-
+          I updated the design and fabricated the transmitter hardware used in
+          the Ham Radio Village Fox Hunt at DEF CON 34, and served as contest
+          lead for the event. The default ham radio fox is a small beacon built around a Seeed
+          XIAO ESP32-C3 and a NiceRF SA868, running single-file CircuitPython
+          firmware that transmits a Morse ID and a short song on a loop. 
+
+          The browser tooling for the foxes is shared on my Tools page:
+          [fox-bench](/tools/#fox-bench) for building transmitters and
+          [fox-hunt-web](/tools/#fox-hunt-web) for finding them. The firmware
+          libraries behind fox-bench, which also target this board and a few other configurations, are under
+          [Embedded and firmware](/projects/#embedded-and-firmware).
+
+  - id: networking
+    name: Networking
+    intro: >-
+      Networks and test environments I have set up, with the tools I wrote to
+      run them.
+    items:
+      - id: vcumedsec-testbed
+        name: VCUMedSec research testbed
+        image: vcumedsec-testbed-network.svg
+        alt: "Conceptual diagram of the air-gapped testbed: a firewall/router isolating research workstations, medical devices under test, a server hosting virtual test environments, and a separate guest network"
+        caption: "The testbed as a conceptual diagram, from the medical device security course notes."
+        summary: An air-gapped, segmented network for medical device security research.
+        features:
+          - Air-gapped, with four tagged VLANs behind one firewall
+          - Management reachable only from ports assigned to it
+          - Segmentation verified by testing, and undergraduate students
+          - A rebuild handbook an undergraduate can follow from bare metal (or inherited hardware)
+        facts:
+          - { label: Role, value: "Set up, tested, and documented the network; wrote NetDash and the guest welcome page" }
+          - { label: Hardware, value: "Dell Precision 7920 rack server, Cisco Catalyst 2960-XR, UniFi access point" }
+          - { label: Software, value: "Proxmox, OPNsense, UniFi Network Application" }
+        links:
+          - { label: Course notes, url: "https://github.com/LC-Linkous/medical_device_security_course_notes" }
+        body: >-
+          An air-gapped network for medical device security research and
+          teaching at VCU, which I set up, tested, and documented. A Dell
+          Precision 7920 rack server runs Proxmox, and an OPNsense VM does all
+          the routing, DHCP, and firewalling for four tagged VLANs:
+          workstations, devices under test, guests, and management. A Cisco
+          Catalyst 2960-XR carries all four to the server over a single trunk,
+          and a ceiling-mounted UniFi access point puts each Wi-Fi network on
+          its own VLAN. Workstations can reach the devices under test; the
+          devices and guests are kept away from the workstations and from
+          management. Management sits on its own tagged VLAN, so a laptop
+          plugged into any unconfigured port lands on a VLAN with no gateway
+          and reaches nothing, which matters on a network built for a security testing lab.
+
+
+          Several lessons went into the rebuild handbook. 1. We needed a proper handbook after
+          years of student turnover and lab development. 2. Our constraints for an isolated network
+          that cannot be connected to the internet meant planning ahead and giving a lot of attention
+          to the firewall. 3. Firewall rules that looked correct one by one still leaked until they were tested against
+          a real host and with intent. 4. A "VLAN problem" that cost a couple days turned out to be 
+          one switch port set up as an
+          access port instead of a trunk. The handbook is written so an 
+          undergraduate can rebuild the whole network from bare metal.
+
+
+          I also wrote the two pages that run on it as our default demo and information center. 
+          NetDash is the network's read-only dashboard, a single Python file using only the standard
+          library: it polls Proxmox, OPNsense, and UniFi and shows client counts
+          per VLAN, interface traffic, firewall activity, and a map of the
+          switch ports, with a demo mode for showing the network without
+          exposing it. It's not special or flashy, so it's straight forward to manage.
+          The guest welcome page is what a visitor reaches after
+          scanning the QR code on a sign in the room and joining the guest Wi-Fi: an
+          explanation of the testbed with its network diagram.
+        gallery:
+          - file: netdash-live.webp
+            alt: "NetDash live view: clients per VLAN, Proxmox VMs, traffic per OPNsense interface, firewall activity, connected clients, and the UniFi access point"
+            caption: "NetDash, live view (demo data): clients per VLAN, the hypervisor's VMs, traffic on each firewall interface, firewall activity, and connected clients."
+          - file: netdash-physical.webp
+            alt: "NetDash physical view: the Cisco switch's 48 ports colored by VLAN with a port list, beside a table of discovered endpoints"
+            caption: "NetDash, physical view (demo data): the switch's ports colored by VLAN, beside the endpoints discovered on the wire."

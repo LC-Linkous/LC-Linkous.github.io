@@ -6,7 +6,7 @@ permalink: /projects/
 ---
 
 Research software, optimizers, Python libraries, firmware, course material,
-hardware, teaching demos, and community projects. The browser instruments have their own page: [Tools](/tools/).
+hardware, teaching demos, and community projects. The browser instruments have their own page, [Tools](/tools/), and so do hardware builds and networking: [Hardware](/hardware/).
 
 <nav class="jumpbar" aria-label="Sections on this page">
 <a href="#antennacat">AntennaCAT</a>
@@ -15,7 +15,6 @@ hardware, teaching demos, and community projects. The browser instruments have t
 <a href="#embedded-and-firmware">Embedded and firmware</a>
 <a href="#teaching-material">Teaching material</a>
 <a href="#demos-and-interactive-labs">Demos and labs</a>
-<a href="#amateur-radio-hardware">Amateur radio</a>
 <a href="#little-ram-pantries">Little Ram Pantries</a>
 <a href="#research-antennas">Research antennas</a>
 <a href="#code-from-papers">Code from papers</a>
@@ -126,7 +125,7 @@ firmware libraries behind [fox-bench](/tools/#fox-bench): `foxlib` in
 CircuitPython for boards driving a NiceRF SA868, and `foxlib-c` in C, shipped as
 a UF2. Both are written against the same `PROTOCOL.md` contract as the page and
 its simulated board, so a fox configured in the browser behaves the same
-whichever firmware it runs. Supported targets are the DC34 fox (XIAO ESP32-C3 +
+whichever firmware it runs. Supported targets are the [DC34 fox](/hardware/#dc34-fox) (XIAO ESP32-C3 +
 SA868), the AI6YM PicoFox, and network foxes on XIAO C3/C6/C5/S3, XIAO
 nRF52840, Waveshare ESP32-S3-Nano, FireBeetle 2 ESP32-C5, and Arduino Nano 33
 BLE. A headless batch flasher writes a fleet of boards from one CSV.
@@ -288,34 +287,9 @@ and then shows what is happening on the air or on the wires.
 | [espsdr-demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | The 2.4 GHz band as an SDR: spectrum, waterfall, I/Q, using ESPARGOS ESP-SDR firmware on the receiver (the full tool is [espsdr-web](/tools/#espsdr-web)) | 1–2 |
 
 The firmware side of these is under [Embedded and firmware](#embedded-and-firmware);
-the LED I–V, Intro EMF, Signals & Modulation, Analog Circuits, and RF
-Propagation labs also appear with the other browser instruments on
+the LED I–V, Intro EMF, Signals & Modulation, Analog Circuits, Digital Logic,
+Control Systems, and RF Propagation labs also appear with the other browser instruments on
 [Tools](/tools/#teaching-instruments).
-
----
-
-## Amateur radio hardware
-
-**[DC34 fox transmitter](https://github.com/HamRadioVillage/dc34fox)** —
-updated the design and fabricated the transmitter hardware used in the Ham
-Radio Village Fox Hunt at DEF CON 34, and served as contest lead for the event.
-The fox is a small beacon built around a Seeed XIAO ESP32-C3 and a NiceRF
-SA868, running single-file CircuitPython firmware that transmits a Morse ID and
-a short song on a loop for direction-finding practice. The repository includes
-flashing, configuration, and legal-operation documentation written for
-first-time hardware users.
-
-**[Fox hunt write-ups](https://github.com/HamRadioVillage/fox-hunt-writeups/tree/main/dc34)** —
-post-contest write-ups covering how the hunt was structured and run.
-
-<figure class="half">
-  <img src="/media/imgs/projects/dc34-fox-board.webp" alt="The DC34 fox transmitter board with the Ham Radio Village Fox Hunt shield badge">
-  <figcaption>The DC34 fox board with its Ham Radio Village Fox Hunt shield. Image from the HamRadioVillage/dc34fox repository.</figcaption>
-</figure>
-
-The browser tooling for these, [fox-bench](/tools/#fox-bench) for building
-transmitters and [fox-hunt-web](/tools/#fox-hunt-web) for finding them, is on
-the Tools page.
 
 ---
 

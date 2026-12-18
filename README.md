@@ -7,7 +7,7 @@ This repo is a semi-migration from a previous project blog, but not intended to 
 View the main page here: https://lc-linkous.github.io/
 
 ## Layout notes
-* `_layouts/default.html` – site chrome (header, nav, sidebar). Pages set `title:` and `nav:` (home, projects, tools, posts, publications, bookshelf, about) in front matter; `nav` controls the highlighted menu item.
+* `_layouts/default.html` – site chrome (header, nav, sidebar). Pages set `title:` and `nav:` (home, projects, tools, hardware, posts, publications, bookshelf, about) in front matter; `nav` controls the highlighted menu item.
 * `_layouts/page.html` – wraps markdown pages (`tools.md`, `projects.md`, `about.md`) in the same article structure as the HTML pages. Set `title:`, `nav:` and `permalink:` in front matter; no H1 in the body.
 * `_layouts/post.html` – wraps posts in `_posts/`. Posts are highlighted under Posts automatically.
 * `_layouts/tags.html` – renders `_tags/<tag>.md` as an archive of posts whose `tags:` list contains `tag-name`. Add a new tag by adding a `_tags/<tag>.md` stub with `tag-name: <tag>`.
@@ -15,6 +15,7 @@ View the main page here: https://lc-linkous.github.io/
 
 ## Data files
 * `_data/publications.yml`, `_data/news.yml` – source for the Publications page and the home page's "Latest paper" / "Latest news" cards. Newest first within each type; `date` (YYYY-MM-01 for month precision) decides what is "latest".
+* `_data/hardware.yml` – source for the Hardware page (`hardware.html`): the cards at the top and the full entries below, in two groups (hardware builds, networking). Each item has a main image, features, facts, links (all optional; a build with no repo just leaves them out), a write-up, and an optional gallery. Images go in `media/imgs/hardware/`; an item without an image shows the tools placeholder.
 * `_data/featured.yml` – the three hand-picked image cards in the home page's top row (project, tool, demo). A card whose image file is missing shows the tools placeholder.
 * `_data/stats.yml` – GitHub and PyPI numbers for the home page. Written nightly by `.github/workflows/stats.yml` running `scripts/update_stats.py` (standard library only; `GITHUB_TOKEN` is the job token). Commits only when a number changes, then requests a Pages build. Run it on demand from the Actions tab ("Run workflow"). Do not edit by hand. Download counts exclude PyPI mirrors; stars and forks are summed over owned, non-fork repositories. The repos listed per-repo are those named in `featured.yml` plus `EXTRA_REPOS` in the script.
 

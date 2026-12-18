@@ -1,0 +1,86 @@
+---
+layout: page
+title: Hardware
+nav: hardware
+permalink: /hardware/
+---
+
+{% comment %}
+  Everything on this page comes from _data/hardware.yml: the card grid at the
+  top and the full entries below are rendered from the same list, as on the
+  Tools page. To add a build or swap a placeholder for a real photo, edit the
+  data file, not this page. Images live in media/imgs/hardware/.
+{% endcomment %}
+{% assign placeholder = "/media/imgs/tools/placeholder.webp" %}
+{% assign imgs = "/media/imgs/hardware/" %}
+
+<p>Hardware I have built and networks I have set up. Each entry has photos and a
+short write-up, with design files linked where they are public. The firmware is
+on <a href="/projects/#embedded-and-firmware">Projects</a> and the browser tools
+are on <a href="/tools/">Tools</a>.</p>
+
+<div class="tool-cards">
+{%- for group in site.data.hardware.groups %}{% for item in group.items %}
+  <div class="tool-card">
+    <a class="tool-card-thumb" href="#{{ item.id }}" tabindex="-1" aria-hidden="true">
+      <img src="{% if item.image %}{{ imgs }}{{ item.image }}{% else %}{{ placeholder }}{% endif %}" alt="" loading="lazy">
+    </a>
+    <div class="tool-card-body">
+      <p class="tool-card-group">{{ group.name }}</p>
+      <p class="tool-card-name"><a href="#{{ item.id }}">{{ item.name }}</a></p>
+      <p class="tool-card-summary">{{ item.summary }}</p>
+      <p class="tool-card-links"><a href="#{{ item.id }}">Details</a>{% if item.links[0] %} · <a href="{{ item.links[0].url }}">{{ item.links[0].label }}</a>{% endif %}</p>
+    </div>
+  </div>
+{%- endfor %}{% endfor %}
+</div>
+
+{% for group in site.data.hardware.groups %}
+<hr>
+
+<h2 id="{{ group.id }}">{{ group.name }}</h2>
+
+{{ group.intro | markdownify }}
+
+{% for item in group.items %}
+<section class="tool-entry hw-entry">
+  <h3 id="{{ item.id }}">{{ item.name }}</h3>
+  <div class="tool-row">
+    <figure class="tool-shot">
+      {% if item.image -%}
+      <a href="{{ imgs }}{{ item.image }}"><img src="{{ imgs }}{{ item.image }}" alt="{{ item.alt | escape }}" loading="lazy"></a>
+      {% if item.caption %}<figcaption>{{ item.caption | escape }}</figcaption>{% endif %}
+      {%- else -%}
+      <img src="{{ placeholder }}" alt="Photo of {{ item.name | escape }} coming soon" loading="lazy">
+      {%- endif %}
+    </figure>
+    <div class="tool-side">
+      {% if item.features %}<ul class="tool-features">
+        {% for f in item.features %}<li>{{ f | escape }}</li>
+        {% endfor %}
+      </ul>{% endif %}
+      {% if item.facts %}<dl class="tool-meta">
+        {% for fact in item.facts %}<dt>{{ fact.label | escape }}</dt><dd>{{ fact.value | escape }}</dd>
+        {% endfor %}
+      </dl>{% endif %}
+      {% if item.links %}<p class="tool-links">
+        {% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+      </p>{% endif %}
+    </div>
+  </div>
+  <div class="tool-body">
+{{ item.body | markdownify }}
+  </div>
+  {% if item.gallery %}
+  <div class="hw-gallery">
+    {% for g in item.gallery %}
+    <figure>
+      <a href="{{ imgs }}{{ g.file }}"><img src="{{ imgs }}{{ g.file }}" alt="{{ g.alt | escape }}" loading="lazy"></a>
+      {% if g.caption %}<figcaption>{{ g.caption | escape }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endfor %}
+{% endfor %}

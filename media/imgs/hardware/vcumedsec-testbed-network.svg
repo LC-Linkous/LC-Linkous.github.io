@@ -1,0 +1,48 @@
+<svg viewBox="0 0 620 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Medical Device Security Testbed network (conceptual)</title>
+  <desc id="desc">An air-gapped network. A firewall/router segments and isolates three test zones: research workstations, medical devices under test, and a server hosting virtual test environments and device data. A separate guest network branches from the firewall and is isolated from all test zones.</desc>
+  <style>
+    .lbl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;fill:#dce8f5}
+    .sub{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:9px;fill:#7286a0}
+  </style>
+
+  <!-- background so it reads in both GitHub light and dark themes -->
+  <rect x="0" y="0" width="620" height="340" rx="10" fill="#0c1220"/>
+
+  <!-- air gap band -->
+  <rect x="8" y="8" width="604" height="26" rx="5" fill="#0e1420" stroke="#223149"/>
+  <text x="310" y="25" text-anchor="middle" class="sub" style="letter-spacing:.25em">◇ AIR-GAPPED · NO INTERNET CONNECTION ◇</text>
+
+  <!-- firewall / router -->
+  <rect x="220" y="54" width="180" height="46" rx="8" fill="#141d2c" stroke="#43c6e8"/>
+  <text x="310" y="74" text-anchor="middle" class="lbl">Firewall / Router</text>
+  <text x="310" y="90" text-anchor="middle" class="sub">segments &amp; isolates every zone</text>
+
+  <g stroke="#223149" stroke-width="1.5" fill="none">
+    <path d="M310 100 L310 130 L120 130 L120 158"/>
+    <path d="M310 130 L310 158"/>
+    <path d="M310 130 L500 130 L500 158"/>
+  </g>
+
+  <!-- test zones -->
+  <rect x="40" y="158" width="160" height="70" rx="8" fill="#141d2c" stroke="#b18cff"/>
+  <text x="120" y="182" text-anchor="middle" class="lbl">Research Workstations</text>
+  <text x="120" y="200" text-anchor="middle" class="sub">analysis · data processing</text>
+  <text x="120" y="214" text-anchor="middle" class="sub">machine learning</text>
+
+  <rect x="230" y="158" width="160" height="70" rx="8" fill="#141d2c" stroke="#ffb454"/>
+  <text x="310" y="182" text-anchor="middle" class="lbl">Medical Devices</text>
+  <text x="310" y="200" text-anchor="middle" class="sub">50+ isolated devices</text>
+  <text x="310" y="214" text-anchor="middle" class="sub">under test</text>
+
+  <rect x="420" y="158" width="160" height="70" rx="8" fill="#141d2c" stroke="#43c6e8"/>
+  <text x="500" y="182" text-anchor="middle" class="lbl">Server / VMs</text>
+  <text x="500" y="200" text-anchor="middle" class="sub">virtual test environments</text>
+  <text x="500" y="214" text-anchor="middle" class="sub">device data storage</text>
+
+  <!-- guest segment: branches from the firewall, routed around the test zones -->
+  <path d="M220 77 L22 77 L22 292 L230 292" stroke="#5fd98a" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+  <rect x="230" y="266" width="200" height="52" rx="8" fill="#0e1420" stroke="#5fd98a" stroke-dasharray="5 4"/>
+  <text x="330" y="288" text-anchor="middle" class="lbl">Guest Network</text>
+  <text x="330" y="304" text-anchor="middle" class="sub">isolated from all test zones</text>
+</svg>
