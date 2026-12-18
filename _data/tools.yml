@@ -234,8 +234,8 @@ groups:
     intro: >-
       From the
       [interactive-hardware-interfacing](https://interactive-hardware-interfacing.github.io/)
-      collection of lab instruments and demos for undergraduate electronics and
-      wireless courses. The wireless and wired-bus demos from the same
+      collection of lab instruments and demos for undergraduate electronics,
+      wireless, digital logic, and controls courses. The wireless and wired-bus demos from the same
       collection are on [Projects](/projects/#demos-and-interactive-labs).
     tools:
       - id: led-iv-lab
@@ -333,13 +333,69 @@ groups:
           - { label: Source, url: "https://github.com/interactive-hardware-interfacing/analog-circuits-lab" }
         body: >-
           Simulations for a first analog electronics course. AC to DC with
-          half-wave, centre-tapped, and bridge rectifiers, then Zener, linear,
+          half-wave, center-tapped, and bridge rectifiers, then Zener, linear,
           and buck-converter regulators; RC and RLC filters with Bode plots,
           poles and zeros, and step responses; op-amp amplifiers, integrators,
           and differentiators with a real op-amp's gain–bandwidth, slew rate, and
           rails beside the ideal one; comparators and the Schmitt trigger; and
           Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
           up. Every view can be shared as a link.
+
+      - id: digital-logic-lab
+        name: Digital Logic Lab
+        alt: "Digital Logic Lab"
+        summary: An introduction to digital logic, from bits to a tiny CPU.
+        features:
+          - "Seventeen tabs: number representation, combinational and sequential logic, a simulated microcontroller, a tiny CPU, and a sandbox"
+          - Gates simulated gate by gate, with delays, glitches, and CMOS transistors
+          - A challenge with an automatic check in every tab
+          - Every tab's state shareable as a link
+          - Checked against an independent NumPy reference
+        hardware: None; simulation only
+        browser: Any modern browser
+        links:
+          - { label: Open, url: "https://interactive-hardware-interfacing.github.io/digital-logic-lab/" }
+          - { label: Source, url: "https://github.com/interactive-hardware-interfacing/digital-logic-lab" }
+        body: >-
+          Browser labs for an introduction to digital logic. Binary, two's
+          complement, and IEEE-754 floating point; gates and the CMOS
+          transistors under them, Boolean algebra and K-maps, multiplexers and
+          decoders, adders with a visible ripple carry, and timing hazards;
+          latches, flip-flops, counters, shift registers, and finite state
+          machines; then a simulated microcontroller with GPIO registers typed
+          as C statements, timers and PWM, polling, interrupts and debouncing,
+          UART, I²C, and SPI frames, and an ADC and DAC. It ends with an 8-bit
+          CPU in the style of the SAP-1, clocked one step at a time, and a
+          sandbox for building and checking circuits. Every tab has a challenge
+          with an automatic check, and every setup can be shared as a link.
+
+      - id: control-systems-lab
+        name: Control Systems Lab
+        alt: "Control Systems Lab"
+        summary: Feedback and control, from cruise control to model predictive control.
+        features:
+          - "Seventeen tabs: feedback basics, PID, analysis, model predictive control, and vehicles on a track"
+          - One PID tuned for a motor, an inverted pendulum, and a drone
+          - A car with tires that can slide, driven around a track with numbers students type
+          - A challenge with an automatic check in every tab
+          - Checked against an independent NumPy/SciPy reference
+        hardware: None; simulation only
+        browser: Any modern browser
+        links:
+          - { label: Open, url: "https://interactive-hardware-interfacing.github.io/control-systems-lab/" }
+          - { label: Source, url: "https://github.com/interactive-hardware-interfacing/control-systems-lab" }
+        body: >-
+          Simulations for feedback and control. Open and closed loop with cruise
+          control on a hill, first- and second-order systems, and on-off control
+          with hysteresis; P, PI, and PID on a DC motor, the effect of sampling,
+          and one controller structure tuned for a motor, an inverted pendulum,
+          and a drone; poles and step responses, root locus, Bode margins with a
+          loop delay, and state feedback that balances a cart-pole; and model
+          predictive control that plans ahead under force and position limits.
+          A final unit drives a car with tires that can slide: cornering at the
+          grip limit, pure-pursuit and Stanley steering around a lap, and speed
+          planning from the track's curvature. Every tab has a challenge with an
+          automatic check, and every setup can be shared as a link.
 
       - id: rf-propagation-lab
         name: RF Propagation Lab

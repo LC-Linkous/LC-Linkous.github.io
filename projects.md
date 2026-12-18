@@ -202,8 +202,8 @@ with no hardware.
 [interactive-hardware-interfacing](https://interactive-hardware-interfacing.github.io/) ·
 [Source](https://github.com/interactive-hardware-interfacing)
 
-A collection of browser-based teaching material for undergraduate electronics
-and wireless courses, kept in its own GitHub organization so each piece can be
+A collection of browser-based teaching material for undergraduate electronics,
+wireless, digital logic, and controls courses, kept in its own GitHub organization so each piece can be
 pulled into a course on its own. Everything runs as a static page. The
 hardware pieces run in Chrome or Edge, carry a `PROTOCOL.md` that the page,
 the simulated hardware, and the firmware are written against, and have a demo
@@ -245,6 +245,23 @@ need no hardware and run in any modern browser.
   gain–bandwidth, slew rate, and rails; comparators and the Schmitt trigger;
   and Hartley, Colpitts, Wien-bridge, and RC phase-shift oscillators starting
   up. Every tab draws its circuit. In testing; all simulation.
+- **[Digital Logic Lab](https://interactive-hardware-interfacing.github.io/digital-logic-lab/)**
+  ([source](https://github.com/interactive-hardware-interfacing/digital-logic-lab)) —
+  browser labs for an introduction to digital logic, in seventeen tabs: binary,
+  two's complement, and floating point; gates and their CMOS transistors,
+  K-maps, adders, and timing hazards; flip-flops, counters, and state machines;
+  a simulated microcontroller's GPIO, timers and PWM, interrupts and
+  debouncing, serial buses, and ADC; and an 8-bit CPU and a circuit sandbox.
+  Every tab has a challenge with an automatic check. All simulation.
+- **[Control Systems Lab](https://interactive-hardware-interfacing.github.io/control-systems-lab/)**
+  ([source](https://github.com/interactive-hardware-interfacing/control-systems-lab)) —
+  feedback and control in seventeen tabs: open and closed loop, first- and
+  second-order systems, PID on a motor, a pendulum, and a drone, root locus,
+  Bode margins, state feedback on a cart-pole, and model predictive control,
+  then a car with tires that can slide, steered around a track and given a
+  speed plan. Every tab has a challenge with an automatic check, and the
+  numbers are checked against an independent NumPy/SciPy reference. All
+  simulation.
 - **[RF Propagation Lab](https://interactive-hardware-interfacing.github.io/rf-propagation-lab/)**
   ([source](https://github.com/interactive-hardware-interfacing/rf-propagation-lab)) —
   how a radio signal gets from one antenna to another, built around the link
