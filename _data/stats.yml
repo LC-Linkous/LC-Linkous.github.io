@@ -2,15 +2,15 @@
 # (nightly). Do not edit by hand; edits are overwritten on the next run.
 # Download counts exclude PyPI mirrors. Stars and forks are summed over
 # repositories the user owns that are not themselves forks.
-updated: '2026-12-18'
+updated: '2026-12-19'
 github:
   user: 'LC-Linkous'
-  public_repos: 50
+  public_repos: 51
   total_stars: 63
   total_forks: 15
-  active_90d: 20
+  active_90d: 21
   most_recent_push:
-    repo: 'LC-Linkous/sdr_dsp_python'
+    repo: 'LC-Linkous/satellite-link-lab'
     pushed_at: '2026-12-18'
   repos:
     LC-Linkous/AntennaCalculationAutotuningTool:
@@ -59,12 +59,12 @@ pypi:
   tsapython:
     version: '4.0.0'
     last_month: 97
-    total: 1172
+    total: 1170
   nvnapython:
     version: '2.0.1'
-    last_month: 24
-    total: 284
+    last_month: 25
+    total: 285
   hackrfpy:
     version: '1.2.0'
-    last_month: 107
-    total: 724
+    last_month: 137
+    total: 754
