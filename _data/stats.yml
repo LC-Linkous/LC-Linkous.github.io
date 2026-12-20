@@ -2,16 +2,16 @@
 # (nightly). Do not edit by hand; edits are overwritten on the next run.
 # Download counts exclude PyPI mirrors. Stars and forks are summed over
 # repositories the user owns that are not themselves forks.
-updated: '2026-12-19'
+updated: '2026-12-20'
 github:
   user: 'LC-Linkous'
   public_repos: 51
-  total_stars: 63
+  total_stars: 64
   total_forks: 15
-  active_90d: 21
+  active_90d: 20
   most_recent_push:
     repo: 'LC-Linkous/satellite-link-lab'
-    pushed_at: '2026-12-18'
+    pushed_at: '2026-12-19'
   repos:
     LC-Linkous/AntennaCalculationAutotuningTool:
       stars: 24
@@ -20,7 +20,7 @@ github:
       latest_release: null
       latest_release_date: null
     LC-Linkous/nanovna-web:
-      stars: 1
+      stars: 2
       forks: 1
       pushed_at: '2026-12-12'
       latest_release: null
@@ -58,13 +58,13 @@ github:
 pypi:
   tsapython:
     version: '4.0.0'
-    last_month: 97
-    total: 1170
+    last_month: 103
+    total: 1174
   nvnapython:
     version: '2.0.1'
     last_month: 25
-    total: 285
+    total: 283
   hackrfpy:
     version: '1.2.0'
-    last_month: 137
-    total: 754
+    last_month: 136
+    total: 752
