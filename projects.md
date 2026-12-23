@@ -161,6 +161,24 @@ in their own browser to get a gaps view and a printable study sheet. An
 equation builder walks through Gauss's law, Ampère's law, Biot–Savart,
 potential, flux, and boundary conditions, explaining common errors.
 
+**[Machine learning notes](https://lc-linkous.github.io/machine_learning_notes/)**
+([source](https://github.com/LC-Linkous/machine_learning_notes)) —
+an interactive topic map and a model trainer, both running entirely in the
+browser. Topic cards have key points, equations, and check questions, with a
+progress view that prints as a study list. The Model Trainer fits a neural
+network, logistic regression, an SVM, or k-nearest neighbors to a small dataset
+and shows the weights, decision regions, and predictions as it learns. Every
+topic card links to the trainer with settings already chosen.
+
+**[Language modeling notes](https://lc-linkous.github.io/language_modeling_notes/)**
+([source](https://github.com/LC-Linkous/language_modeling_notes)) —
+interactive notes on how large language models work, running entirely in the
+browser. A seven-step walkthrough goes from n-gram counts through tokens, word
+vectors, and attention to the whole model. Four labs go further: training
+tokenizers and comparing them with GPT-2's, the search half of
+retrieval-augmented generation, scoring models and judging whether a ranking
+is luck, and fine-tuning a small next-letter network live on the page.
+
 **[Cryptography and encryption](https://github.com/LC-Linkous/cryptography_examples)** —
 basic encryption methods, their decryption, and an overview of cryptography,
 with demos and references for further reading.
