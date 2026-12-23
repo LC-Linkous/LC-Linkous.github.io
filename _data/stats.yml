@@ -2,7 +2,7 @@
 # (nightly). Do not edit by hand; edits are overwritten on the next run.
 # Download counts exclude PyPI mirrors. Stars and forks are summed over
 # repositories the user owns that are not themselves forks.
-updated: '2026-12-22'
+updated: '2026-12-23'
 github:
   user: 'LC-Linkous'
   public_repos: 52
@@ -10,8 +10,8 @@ github:
   total_forks: 15
   active_90d: 20
   most_recent_push:
-    repo: 'LC-Linkous/fox-bench'
-    pushed_at: '2026-12-22'
+    repo: 'LC-Linkous/hackRF_python'
+    pushed_at: '2026-12-23'
   repos:
     LC-Linkous/AntennaCalculationAutotuningTool:
       stars: 24
@@ -28,7 +28,7 @@ github:
     LC-Linkous/espsdr-web:
       stars: 0
       forks: 0
-      pushed_at: '2026-12-16'
+      pushed_at: '2026-12-22'
       latest_release: 'firmware-tone'
       latest_release_date: '2026-12-16'
     LC-Linkous/tinysa-web:
@@ -58,13 +58,13 @@ github:
 pypi:
   tsapython:
     version: '4.0.0'
-    last_month: 104
-    total: 1175
+    last_month: 110
+    total: 1180
   nvnapython:
     version: '2.0.1'
-    last_month: 26
-    total: 277
+    last_month: 27
+    total: 276
   hackrfpy:
     version: '1.2.0'
     last_month: 129
-    total: 748
+    total: 749
