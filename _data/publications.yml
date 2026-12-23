@@ -72,7 +72,7 @@
       url: /projects/#little-ram-pantries
 - type: journal
   title: 'Textile-Based Inkjet-Printed RFIDs: Exploring wearable antennas in the real world'
-  date: '2023-02-01'
+  date: '2024-02-01'
   date_precision: month
   url: https://doi.org/10.1109/MAP.2023.3334671
   citation: |-
@@ -233,6 +233,13 @@
     - text: AntennaCAT
       url: /projects/#antennacat
 - type: conference
+  title: Programmable Liquid Microwave GRIN Lens
+  date: '2023-01-10'
+  date_precision: day
+  url: https://doi.org/10.23919/USNC-URSINRSM57470.2023.10043112
+  citation: |-
+    J. Lundquist, L. Linkous, and E. Topsakal, <em>"Programmable Liquid Microwave GRIN Lens,"</em> 2023 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2023, pp. 66-67, <a href="https://doi.org/10.23919/USNC-URSINRSM57470.2023.10043112" target="_blank">doi:10.23919/USNC-URSINRSM57470.2023.10043112</a>.
+- type: conference
   title: Patch Antenna Calculations and Fabrication Made Simple for Cyber Security Research
   date: '2023-06-01'
   date_precision: month
@@ -306,12 +313,12 @@
   citation: |-
     L. Linkous, N. Zohrabi, and S. Abdelwahed, <em>"Health Monitoring in Smart Homes Utilizing Internet of Things,"</em> 2019 IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE), Arlington, VA, USA, 2019, pp. 29-34, <a href="https://doi.org/10.1109/CHASE48038.2019.00020" target="_blank">doi:10.1109/CHASE48038.2019.00020</a>.
 - type: conference
-  title: A testbed for a smart building
+  title: 'A testbed for a smart building: design and implementation'
   date: '2019-04-15'
   date_precision: day
   url: https://doi.org/10.1145/3313237.3313296
   citation: |-
-    R. Eini, L. Linkous, N. Zohrabi, and S. Abdelwahed, <em>“A testbed for a smart building,”</em> Proceedings of the Fourth Workshop on International Science of Smart City Operations and Platforms Engineering - SCOPE ’19, 2019, <a href="https://doi.org/10.1145/3313237.3313296" target="_blank">doi:10.1145/3313237.3313296</a>.
+    R. Eini, L. Linkous, N. Zohrabi, and S. Abdelwahed, <em>“A testbed for a smart building: design and implementation,”</em> Proceedings of the Fourth Workshop on International Science of Smart City Operations and Platforms Engineering - SCOPE ’19, 2019, <a href="https://doi.org/10.1145/3313237.3313296" target="_blank">doi:10.1145/3313237.3313296</a>.
 - type: poster
   title: Frequency Selective Surfaces for Security and Shielding
   date: '2025-04-01'

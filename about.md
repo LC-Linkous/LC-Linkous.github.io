@@ -75,8 +75,7 @@ are collected at
 - [ResearchGate](https://www.researchgate.net/profile/Lauren-Linkous)
 - [LinkedIn](https://www.linkedin.com/in/lauren-linkous) — the best way to reach
   me about collaboration
-- On the air as KY4ZR (Amateur Extra); volunteer examiner and contest lead with
-  [Ham Radio Village](https://hamvillage.org/)
+- On the air as KY4ZR (Amateur Extra)
 
 ## About this site
 
