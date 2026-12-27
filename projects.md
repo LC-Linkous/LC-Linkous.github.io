@@ -110,9 +110,34 @@ any of the device manufacturers.
   <figcaption>A live S11 measurement scripted with nanoVNA_python: magnitude, phase, waterfall, and complex plane, the same views the browser tool shows.</figcaption>
 </figure>
 
-**[sdr_dsp_python](https://github.com/LC-Linkous/sdr_dsp_python)** is a DSP
-library in progress, developed alongside the device libraries for processing
-collected data.
+### sdr-dsp
+
+[Source](https://github.com/LC-Linkous/sdr_dsp_python) ·
+[PyPI](https://pypi.org/project/sdr-dsp/) ·
+[Examples](https://github.com/LC-Linkous/sdr_dsp_python/blob/main/docs/EXAMPLES.md) ·
+[Changelog](https://github.com/LC-Linkous/sdr_dsp_python/blob/main/CHANGELOG.md)
+
+```bash
+pip install sdr-dsp
+```
+
+A device-agnostic DSP library for software-defined radio, developed alongside
+the device libraries for processing collected data. It takes IQ samples from a
+file, a numpy array, or a live radio and covers filtering, spectra,
+demodulation and modulation, synchronization, packet framing, and error
+correction, as plain functions composed in a script. The core needs only numpy
+and scipy, and the repository has 53 example scripts.
+
+**Status:** 1.0.0 (December 2026) is the first public release. Transmit and
+receive are validated over the air with a HackRF One through `hackrfpy`: FM
+broadcast, NOAA Weather Radio, and BLE advertisements on receive; a Morse ID
+and a BLE advertisement on transmit. PSK, QAM, spread spectrum, and the
+two-radio link protocol have been checked in software only.
+
+<figure class="half">
+  <img src="/media/imgs/projects/sdr-dsp-fm-station.webp" alt="Two plots from sdr-dsp: the spectrum of a 2 MHz capture centered on an FM station, and the demodulated composite with mono audio, 19 kHz pilot, stereo difference, and RDS labeled">
+  <figcaption>A broadcast FM capture processed with sdr-dsp: the station in 2 MHz of spectrum, and the composite signal after demodulation.</figcaption>
+</figure>
 
 ---
 

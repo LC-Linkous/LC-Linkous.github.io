@@ -40,7 +40,7 @@ EXTRA_REPOS = [
     f"{USER}/fox-hunt-web",
     f"{USER}/fox-bench",
 ]
-PACKAGES = ["tsapython", "nvnapython", "hackrfpy"]
+PACKAGES = ["tsapython", "nvnapython", "hackrfpy", "sdr-dsp"]
 OUT = os.path.join(os.path.dirname(__file__), "..", "_data", "stats.yml")
 FEATURED = os.path.join(os.path.dirname(__file__), "..", "_data", "featured.yml")
 
