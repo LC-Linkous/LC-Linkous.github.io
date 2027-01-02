@@ -2,11 +2,11 @@
 # (nightly). Do not edit by hand; edits are overwritten on the next run.
 # Download counts exclude PyPI mirrors. Stars and forks are summed over
 # repositories the user owns that are not themselves forks.
-updated: '2027-01-01'
+updated: '2027-01-02'
 github:
   user: 'LC-Linkous'
   public_repos: 56
-  total_stars: 68
+  total_stars: 69
   total_forks: 15
   active_90d: 33
   most_recent_push:
@@ -58,17 +58,17 @@ github:
 pypi:
   tsapython:
     version: '4.0.0'
-    last_month: 92
-    total: 1094
+    last_month: 98
+    total: 1092
   nvnapython:
     version: '2.0.1'
     last_month: 29
     total: 281
   hackrfpy:
     version: '1.4.0'
-    last_month: 698
-    total: 1325
+    last_month: 700
+    total: 1331
   sdr-dsp:
     version: '1.0.0'
-    last_month: 292
-    total: 292
+    last_month: 297
+    total: 297
